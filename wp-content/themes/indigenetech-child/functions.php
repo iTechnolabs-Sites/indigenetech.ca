@@ -522,8 +522,7 @@ add_filter('nav_menu_link_attributes', function ($atts) {
 class Menu_Icon_Walker extends Walker_Nav_Menu {
     function start_el(&$output, $item, $depth = 0, $args = null, $id = 0) {
         if ($depth === 0) {
-            $output .= '<li class="menu-item has-mega">';
-            if (itech_is_placeholder_url($item->url)) {
+$output .= '<li class="menu-item has-mega mega-' . esc_attr(sanitize_title($item->title)) . '">';      if (itech_is_placeholder_url($item->url)) {
                 // "What We Do": opens the mega menu, has no page of its own.
                 // A link to "#" jumped to the top of the page; render a focusable
                 // toggle instead (the menu opens on hover and on keyboard focus).

@@ -1,4 +1,90 @@
-.breadcrumb {
+/* ===== About Us mega menu: compact, vertical links, 5px gap ===== */
+
+.main-menu > li.mega-about-us {
+  position: relative !important;
+}
+
+.main-menu > li.mega-about-us > .mega-menu {
+  position: absolute !important;
+  top: calc(100% + 5px) !important;
+  left: 50% !important;
+  right: auto !important;
+  transform: translateX(-50%) !important;
+  width: max-content !important;
+  max-width: calc(100vw - 40px);
+  grid-template-columns: 340px auto !important;
+  gap: 0 !important;
+  column-gap: 0 !important;
+}
+
+/* 5px gap mein hover na toote */
+.main-menu > li.mega-about-us > .mega-menu::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -5px;
+  height: 5px;
+}
+
+/* Left: CTA box */
+.mega-about-us .mega-cta {
+  width: 340px !important;
+  flex: 0 0 340px !important;
+  margin: 0 !important;
+  padding-right: 24px !important;
+  box-sizing: border-box;
+}
+
+/* Right: links box */
+.mega-about-us .mega-menu-right {
+  width: auto !important;
+  flex: 0 0 auto !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 0 0 0 24px !important;
+}
+
+/* Links ek hi column mein (vertical) */
+.mega-about-us .sub-menu {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  text-align: left !important;
+}
+
+.mega-about-us .sub-menu li {
+  text-align: left !important;
+  width: 100%;
+}
+
+/* Icon left, text right, ek line mein */
+.mega-about-us .sub-menu li a {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  gap: 10px !important;
+  text-align: left !important;
+  white-space: nowrap;
+  padding: 0 !important;
+}
+
+.mega-about-us .sub-menu li a img.submenu-icon {
+  width: 28px !important;
+  height: 28px !important;
+  flex: 0 0 28px !important;
+  margin: 0 !important;
+  object-fit: contain;
+}
+
+.mega-about-us .sub-menu li a span {
+  display: inline !important;
+  margin: 0 !important;
+}.breadcrumb {
   padding: 130px 0;
   background: #f9f9f9;
   position: relative;
