@@ -376,7 +376,7 @@ get_header();
                 </div>
             </div>
     </div>
-  </div>
+
 </section>
 
 <!-- Quick service chips -->
