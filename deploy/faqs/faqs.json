@@ -1,0 +1,247 @@
+{
+  "note": "New FAQs appended to the existing FAQ accordion on each page. 'anchor' is an existing question on that page, used to find the right accordion.",
+  "pages": [
+    {
+      "path": "front-page",
+      "anchor": "",
+      "faqs": [
+        {
+          "q": "What does IndigeneTech build?",
+          "a": "We design and build custom software: enterprise systems, mobile and web apps, ERP, cloud, AI and data projects. We also offer IT consulting and staff augmentation when you need extra people on an existing team."
+        },
+        {
+          "q": "Do you only work with Indigenous organizations?",
+          "a": "No. We are Indigenous-owned and operated, and we work with businesses, public sector bodies and Indigenous organizations of all sizes."
+        },
+        {
+          "q": "Can you take over or improve software we already have?",
+          "a": "Yes. Many projects start with an existing system. We review the code and setup, fix what is urgent, and plan improvements so your team can keep working while the system gets better."
+        },
+        {
+          "q": "How do we start a project with you?",
+          "a": "Book the free 30-minute call. We talk through your goals and current systems, then suggest a sensible first phase with a clear scope before any larger commitment."
+        }
+      ]
+    },
+    {
+      "path": "enterprise-custom-software-development",
+      "anchor": "Do you work with existing Enterprise Software Solutions or only build from scratch?",
+      "faqs": [
+        {
+          "q": "How long does an enterprise software project take?",
+          "a": "It depends on scope. A focused first release often takes a few months, and larger systems are delivered in phases so your team gets working software early instead of waiting for one big launch."
+        },
+        {
+          "q": "Who owns the code when the project is finished?",
+          "a": "You do. The agreement sets out ownership, and we hand over the source code, documentation and access so you are never locked in to us."
+        },
+        {
+          "q": "Can the new system connect to our existing tools?",
+          "a": "Yes. We plan integrations with your finance, CRM, HR and other systems from the start, so data moves between them without double entry."
+        },
+        {
+          "q": "What happens after launch?",
+          "a": "We offer ongoing support and maintenance: monitoring, security updates, fixes and small improvements, agreed in a plan that fits how much help you need."
+        }
+      ]
+    },
+    {
+      "path": "app-development",
+      "anchor": "What is app development and why is it important?",
+      "faqs": [
+        {
+          "q": "Do you publish the app to the App Store and Google Play?",
+          "a": "Yes. We prepare the store listings, handle the review process and publish under your own developer accounts, so the app and its listings stay yours."
+        },
+        {
+          "q": "Can you add features to an app we already have?",
+          "a": "Yes. We review the existing code first, then plan new features and fixes so they fit what is already there without breaking it."
+        },
+        {
+          "q": "Will the app work without an internet connection?",
+          "a": "It can. If your users work in areas with weak or no signal, we design the app to save data on the device and sync when a connection returns."
+        },
+        {
+          "q": "Do you support the app after launch?",
+          "a": "Yes. We offer support plans that cover operating system updates, bug fixes, monitoring and new features as your needs change."
+        }
+      ]
+    },
+    {
+      "path": "web-development",
+      "anchor": "What are web development services?",
+      "faqs": [
+        {
+          "q": "How long does it take to build a website or web app?",
+          "a": "A marketing website usually takes weeks, while a web application with accounts, data and integrations takes longer. We give you a timeline once the scope is clear."
+        },
+        {
+          "q": "Will the website work well on phones?",
+          "a": "Yes. Every site we build is responsive, so it works on phones, tablets and desktops, and we test it on real devices before launch."
+        },
+        {
+          "q": "Can you redesign our current website without losing search rankings?",
+          "a": "Yes. We map your existing pages, keep or redirect important URLs and carry over search settings, so visitors and search engines find the new pages."
+        },
+        {
+          "q": "Can our staff update the website themselves?",
+          "a": "Yes. We set up an easy content management system and show your team how to edit pages, posts and images without needing a developer."
+        }
+      ]
+    },
+    {
+      "path": "ai-ml-development",
+      "anchor": "Why should you hire AI and ML development Services?",
+      "faqs": [
+        {
+          "q": "How do we know if our organization is ready for AI?",
+          "a": "Start with a clear problem, the data that relates to it and people who will use the result. We help you check these in a short readiness review before any build."
+        },
+        {
+          "q": "Can AI work with the data we already have?",
+          "a": "Often, yes. We review the quality and structure of your data first, then clean and organize it where needed so models give reliable results."
+        },
+        {
+          "q": "How do you keep sensitive data private in AI projects?",
+          "a": "We agree data rules with you up front, limit who and what can access the data, and choose tools and hosting that respect your privacy and data governance needs."
+        },
+        {
+          "q": "How do we get started with an AI project?",
+          "a": "Book the free 30-minute call. We discuss your goals and data, and suggest a small first project that can show value before a larger investment."
+        }
+      ]
+    },
+    {
+      "path": "erp-solutions",
+      "anchor": "What are ERP services?",
+      "faqs": [
+        {
+          "q": "How long does an ERP implementation take?",
+          "a": "It depends on the number of departments, locations and integrations. Most projects are delivered in phases, starting with the areas that matter most to your operations."
+        },
+        {
+          "q": "Can you move us from our old ERP to a new one?",
+          "a": "Yes. We plan the migration, move and check your data, and run the old and new systems side by side where needed so daily work is not disrupted."
+        },
+        {
+          "q": "Can the ERP connect to our other systems?",
+          "a": "Yes. We connect your ERP to tools such as e-commerce, payroll, CRM and reporting, so information flows between them without manual re-entry."
+        },
+        {
+          "q": "Do you train our staff on the new ERP?",
+          "a": "Yes. We train staff by role, provide simple guides and stay available after go-live to answer questions while your team settles in."
+        }
+      ]
+    },
+    {
+      "path": "cloud-solutions",
+      "anchor": "What cloud platforms do you use?",
+      "faqs": [
+        {
+          "q": "Can our data be stored in Canada?",
+          "a": "Yes. The major cloud providers offer Canadian regions, and we can set up your systems so data is stored in Canada when your policies or contracts require it."
+        },
+        {
+          "q": "Will moving to the cloud cause downtime?",
+          "a": "We plan migrations to keep downtime short, test each step first and schedule the final switch at a quiet time for your organization."
+        },
+        {
+          "q": "How do you control cloud costs?",
+          "a": "We size resources to real usage, set budgets and alerts, and review spending regularly so you only pay for what you need."
+        },
+        {
+          "q": "Do you manage cloud systems after setup?",
+          "a": "Yes. We offer ongoing management that covers monitoring, backups, security updates and cost reviews."
+        }
+      ]
+    },
+    {
+      "path": "blockchain-solutions",
+      "anchor": "What are Blockchain Solutions?",
+      "faqs": [
+        {
+          "q": "Does our project actually need a blockchain?",
+          "a": "Not always. We first check whether a regular database would do the job. A blockchain makes sense when several parties need a shared record that no single party controls."
+        },
+        {
+          "q": "Can you build smart contracts?",
+          "a": "Yes. We design, write and test smart contracts carefully before they are deployed, because errors in a live contract are hard to fix."
+        },
+        {
+          "q": "How long does a blockchain project take?",
+          "a": "It depends on scope. We usually start with a proof of concept to test the idea, then build the full solution in phases."
+        },
+        {
+          "q": "How do we get started?",
+          "a": "Book the free 30-minute call. We discuss your use case and tell you honestly whether blockchain is the right fit."
+        }
+      ]
+    },
+    {
+      "path": "custom-vr-development",
+      "anchor": "Can I test your AR/VR services before a long-term commitment?",
+      "faqs": [
+        {
+          "q": "Which devices do your AR and VR apps support?",
+          "a": "We build for common headsets as well as phones and tablets, and choose the platform based on who will use the app and where."
+        },
+        {
+          "q": "Can AR or VR be used for staff training?",
+          "a": "Yes. Training is one of the most practical uses. Staff can practise tasks safely and repeat them as often as needed."
+        },
+        {
+          "q": "Do users need special equipment for AR?",
+          "a": "Usually not. Many AR experiences run on a regular smartphone or tablet, which keeps costs down and makes them easy to share."
+        },
+        {
+          "q": "Do you support AR/VR apps after launch?",
+          "a": "Yes. We provide updates for new devices and operating systems, fix issues and add content as your needs grow."
+        }
+      ]
+    },
+    {
+      "path": "it-consulting",
+      "anchor": "How IT consultancy can benefit your business?",
+      "faqs": [
+        {
+          "q": "Can you help us plan a technology roadmap?",
+          "a": "Yes. We review your current systems and goals, then set out priorities, budget ranges and a realistic order of work for the next few years."
+        },
+        {
+          "q": "Can you help us choose software or vendors?",
+          "a": "Yes. We help you define requirements, compare options and ask vendors the right questions, so the choice fits your needs and budget."
+        },
+        {
+          "q": "Do you work alongside our internal IT team?",
+          "a": "Yes. We support your existing team with advice, planning and hands-on help, rather than replacing them."
+        },
+        {
+          "q": "How do we get started with IT consulting?",
+          "a": "Book the free 30-minute call. We talk through your challenges and suggest where an outside view would help most."
+        }
+      ]
+    },
+    {
+      "path": "it-staff-augmentation",
+      "anchor": "What is IT staff augmentation?",
+      "faqs": [
+        {
+          "q": "What roles can you provide?",
+          "a": "We provide developers, designers, testers, project managers and other technology roles, depending on what your team is missing."
+        },
+        {
+          "q": "Can we scale the team up or down?",
+          "a": "Yes. You can add people for a busy phase and reduce the team when the work slows down, as agreed in the engagement."
+        },
+        {
+          "q": "Who manages the augmented staff?",
+          "a": "Your managers direct the day-to-day work, the same way they would for your own staff, while we handle the employment side."
+        },
+        {
+          "q": "Will augmented staff follow our processes and tools?",
+          "a": "Yes. They work in your tools and follow your processes, security rules and meeting schedule, so they fit into your team."
+        }
+      ]
+    }
+  ]
+}
