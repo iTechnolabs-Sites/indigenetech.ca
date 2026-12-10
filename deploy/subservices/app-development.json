@@ -200,6 +200,22 @@
     {
      "q": "What happens after launch?",
      "a": "We stay for updates, new iOS and Android versions, bug fixes, performance tuning and new features, with simple reports."
+    },
+    {
+     "q": "How do we get started?",
+     "a": "Book a free 20-minute call to map your idea. We then turn it into an MVP plan and a clickable prototype before any code is written."
+    },
+    {
+     "q": "Can React Native apps work offline?",
+     "a": "Yes. Key screens and data can be stored on the device and synced when the connection returns, which helps users with patchy coverage."
+    },
+    {
+     "q": "How do updates reach users?",
+     "a": "Updates are released through the App Store and Google Play. We plan releases with you so both platforms update together."
+    },
+    {
+     "q": "How is pricing set?",
+     "a": "We agree on the scope of each milestone up front, so you know the cost before work starts. Weekly demos let you see progress against that scope."
     }
    ]
   },
@@ -291,6 +307,22 @@
     {
      "q": "Can a Flutter app also run in the browser?",
      "a": "Flutter can target the web too. For public, content-heavy sites a regular website is usually better, but for internal tools and dashboards a Flutter web build can share most of the app's code."
+    },
+    {
+     "q": "How do we get started?",
+     "a": "Book a free 20-minute call to map your idea. We then turn it into an MVP plan and a clickable prototype before any code is written."
+    },
+    {
+     "q": "Can Flutter apps work offline?",
+     "a": "Yes. Data can be stored on the device and synced when users are back online."
+    },
+    {
+     "q": "Will a Flutter app match our brand?",
+     "a": "Yes. Flutter draws its own interface, so your colours, fonts and custom components look the same on every phone."
+    },
+    {
+     "q": "Do you support the app after launch?",
+     "a": "Yes. We provide updates, fixes, performance tuning and new features under clear SLAs, with simple reports."
     }
    ]
   },
@@ -382,6 +414,22 @@
     {
      "q": "Can we try the app before it goes live?",
      "a": "Yes. You get test builds through TestFlight during development and run your own acceptance testing before release."
+    },
+    {
+     "q": "How do we get started?",
+     "a": "Book a free 20-minute call to map your idea. We then turn it into an MVP plan and a clickable prototype before any code is written."
+    },
+    {
+     "q": "Do we need our own Apple Developer account?",
+     "a": "Yes, we recommend publishing under your organization's own account so you own the App Store listing. We help you set it up."
+    },
+    {
+     "q": "Will the app support iPad as well as iPhone?",
+     "a": "It can. We agree on the devices to support during planning and design layouts for each screen size."
+    },
+    {
+     "q": "What happens when Apple releases a new iOS version?",
+     "a": "We test the app against the new version and release any fixes needed, as part of ongoing support."
     }
    ]
   },
@@ -473,6 +521,22 @@
     {
      "q": "Can you fix or update an existing Android app?",
      "a": "Yes. We start with a health check of the code, crashes and reviews, fix the urgent issues first, then plan improvements."
+    },
+    {
+     "q": "How do we get started?",
+     "a": "Book a free 20-minute call to map your idea. We then turn it into an MVP plan and a clickable prototype before any code is written."
+    },
+    {
+     "q": "Do we need our own Google Play developer account?",
+     "a": "Yes, we recommend publishing under your organization's own account so you own the listing. We help you set it up."
+    },
+    {
+     "q": "Can the app work offline?",
+     "a": "Yes. Key data can be stored on the device and synced when the connection returns, which helps field staff and users with patchy coverage."
+    },
+    {
+     "q": "How do you monitor the app after launch?",
+     "a": "We set up crash reporting and monitoring, so problems are spotted early and fixed in the next release."
     }
    ]
   },
@@ -564,6 +628,22 @@
     {
      "q": "Does cross-platform development cost less?",
      "a": "Usually, because one team builds and maintains one codebase instead of two or three. The saving depends on how much platform-specific work your app needs, and we show it in your estimate."
+    },
+    {
+     "q": "How do we get started?",
+     "a": "Book a free 20-minute call to map your idea. We then turn it into an MVP plan and a clickable prototype before any code is written."
+    },
+    {
+     "q": "Do both stores get updates at the same time?",
+     "a": "We plan releases so iOS and Android updates go out together, subject to each store's review."
+    },
+    {
+     "q": "Can we switch from React Native to Flutter later, or the other way round?",
+     "a": "It's possible but usually means rebuilding the app's interface. That's why we compare both carefully with you before starting."
+    },
+    {
+     "q": "Can you take over an existing cross-platform app?",
+     "a": "Yes. We review the code, packages and store setup, fix what's urgent first, then plan new features in sprints."
     }
    ]
   },
@@ -655,6 +735,22 @@
     {
      "q": "Will it work for users with poor internet?",
      "a": "Yes. That's one of the main reasons to choose a PWA: cached screens load quickly, key features work offline, and data syncs when the connection returns."
+    },
+    {
+     "q": "How do we get started?",
+     "a": "Book a free 20-minute call to map your idea. We then scope the PWA and show you a clickable prototype before any code is written."
+    },
+    {
+     "q": "How do updates reach users?",
+     "a": "Users get updates the next time they open the app, with no store approval needed."
+    },
+    {
+     "q": "Can a PWA send notifications?",
+     "a": "Yes. Users who opt in can receive notifications on Android and desktop browsers, and on iPhone when the PWA is added to the home screen."
+    },
+    {
+     "q": "Is a PWA cheaper than a native app?",
+     "a": "Often, because one web codebase serves phones, tablets and desktops. Whether it fits depends on the device features your app needs."
     }
    ]
   }

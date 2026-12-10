@@ -197,6 +197,22 @@
         {
           "q": "How long does a first phase take?",
           "a": "It depends on the number of sources and their quality. After the audit you get a phased plan with milestones, starting with the reports that save your team the most time."
+        },
+        {
+          "q": "How do we know if our data is a problem?",
+          "a": "Common signs are reports that don't match, the same customer or item stored several ways, and staff spending hours reconciling spreadsheets. A short review of your main systems shows where the gaps are."
+        },
+        {
+          "q": "Can you build dashboards on top of our data?",
+          "a": "Yes. Once the data is cleaned and connected, we set up dashboards and reports your managers and board can trust and use without exporting to spreadsheets."
+        },
+        {
+          "q": "Who decides who can see which data?",
+          "a": "You do. We set up roles and access rules with your team, so each person sees only what their work needs, and access can be reviewed and changed over time."
+        },
+        {
+          "q": "How do we get started?",
+          "a": "Book the free 30-minute call. We talk through your systems and reporting needs and suggest a sensible first phase."
         }
       ]
     },
@@ -284,6 +300,22 @@
         {
           "q": "Who owns the integration code?",
           "a": "You do. You get the code, documentation and access, so you are never locked in."
+        },
+        {
+          "q": "Do our systems need an API to be connected?",
+          "a": "It helps, and most modern business software has one. For older systems, file exports, database connections or scheduled imports can often fill the gap."
+        },
+        {
+          "q": "Will integration slow down our existing systems?",
+          "a": "It shouldn't. We plan when and how often data moves, and test the load before going live so your day-to-day work isn't affected."
+        },
+        {
+          "q": "Can we see what data moved and when?",
+          "a": "Yes. Integrations include logs and alerts, so your team can check what synced, spot failures and see what was retried."
+        },
+        {
+          "q": "What happens when one of the connected systems is upgraded?",
+          "a": "We check the vendor's change notes, test the integration against the new version and update it if needed. This can be part of an ongoing support plan."
         }
       ]
     },
@@ -371,6 +403,22 @@
         {
           "q": "How do you estimate cost and time?",
           "a": "After the assessment you get a phased plan with effort per phase. You can start with the part that causes the most pain and decide on later phases as you go."
+        },
+        {
+          "q": "How do we know if our application needs modernizing?",
+          "a": "Typical signs are rising maintenance costs, security updates that are no longer available, difficulty finding people who know the technology, and features that are hard to change."
+        },
+        {
+          "q": "Can you work with an application nobody fully understands anymore?",
+          "a": "Yes. We start by reviewing the code, data and how staff use the system, and document what we find before recommending any changes."
+        },
+        {
+          "q": "Will our staff need retraining?",
+          "a": "That depends on how much the screens change. We involve users early, keep familiar workflows where they work well, and provide training and documentation before launch."
+        },
+        {
+          "q": "Can modernization be done in phases?",
+          "a": "Usually, yes. Replacing one part at a time spreads the cost, lowers risk and lets your team see working results along the way."
         }
       ]
     },
@@ -458,6 +506,22 @@
         {
           "q": "Can the plan include new features?",
           "a": "Small enhancements can be included. Larger features are estimated separately so your monthly plan stays predictable."
+        },
+        {
+          "q": "What does a maintenance plan usually cover?",
+          "a": "Bug fixes, security and dependency updates, monitoring, backup checks and small improvements, with the scope and response times written into the plan."
+        },
+        {
+          "q": "Do we need a long-term contract?",
+          "a": "We agree on the term with you. Many teams start with a short review of the software, then choose a plan that fits how much support they need."
+        },
+        {
+          "q": "Will you keep documentation up to date?",
+          "a": "Yes. Changes we make are documented, so your team, or any future developer, can understand how the system works."
+        },
+        {
+          "q": "Can you help when our original developer is no longer available?",
+          "a": "Yes. We review the code and setup, document what we find, fix urgent issues first and then plan regular maintenance."
         }
       ]
     },
@@ -545,6 +609,22 @@
         {
           "q": "How do you keep customer data secure?",
           "a": "Role-based access, encryption in transit and at rest, single sign-on, audit logs and regular backups are part of the build."
+        },
+        {
+          "q": "How long does it take to get a first version?",
+          "a": "It depends on your processes and integrations. We usually start with the core of your sales flow and add automations and integrations in later sprints, with weekly demos throughout."
+        },
+        {
+          "q": "Can the CRM work on phones for staff in the field?",
+          "a": "Yes. We design the CRM to work in mobile browsers, so staff can update contacts, deals and tasks away from the office."
+        },
+        {
+          "q": "Can we change stages and fields later?",
+          "a": "Yes. Stages, fields and automations are designed so your team can adjust them as your process changes, and bigger changes can be added in later releases."
+        },
+        {
+          "q": "How do you keep the project confidential?",
+          "a": "We sign strict NDAs before we discuss your sales process or customer data, and access to your data is limited to the people working on the project."
         }
       ]
     }

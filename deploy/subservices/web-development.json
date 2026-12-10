@@ -205,6 +205,22 @@
     {
      "q": "Can the store connect to our inventory or accounting system?",
      "a": "Yes. Common connections include ERP, accounting, CRM, shipping and email tools, so orders, stock and invoices stay in sync."
+    },
+    {
+     "q": "Can we sell to customers outside Canada?",
+     "a": "Yes. We can set up multiple currencies, international shipping rates and the tax settings for the places you sell."
+    },
+    {
+     "q": "Can our staff manage products and orders themselves?",
+     "a": "Yes. Your team can add products, change prices, run promotions and process orders from the store's admin without a developer."
+    },
+    {
+     "q": "Will the store be found in search engines?",
+     "a": "We build stores with fast pages, clean markup, structured data and on-page basics, so customers can find your products."
+    },
+    {
+     "q": "What happens after launch?",
+     "a": "Our care plan covers updates, backups and fixes, and we can keep improving the store based on what your sales data shows."
     }
    ]
   },
@@ -296,6 +312,22 @@
     {
      "q": "Can we start small?",
      "a": "Yes. We often start with one process as a first release, then add features in sprints based on feedback from your team."
+    },
+    {
+     "q": "How do we get started?",
+     "a": "Book the free 30-minute call to map your process. We then plan screens, user roles and a first release with costs and dates."
+    },
+    {
+     "q": "Will our information stay confidential?",
+     "a": "Yes. We sign NDAs before discussing your processes, and access to your data is limited to the people working on the project."
+    },
+    {
+     "q": "Can staff use it outside the office?",
+     "a": "Yes. Web applications run in the browser, so staff can sign in securely from the office, home or the field."
+    },
+    {
+     "q": "Who maintains the application after launch?",
+     "a": "We offer a care plan for updates, backups and fixes, and can add new features in sprints as your needs grow."
     }
    ]
   },
@@ -387,6 +419,22 @@
     {
      "q": "How do you keep the CMS secure?",
      "a": "We keep the core and plugins to what you need, apply updates, set strong logins and roles, and run daily backups."
+    },
+    {
+     "q": "Can the CMS handle more than one language?",
+     "a": "Yes. We can set up multilingual content, so editors manage each language version in the same system."
+    },
+    {
+     "q": "Do you train our editors?",
+     "a": "Yes. We provide hands-on training and clear documentation, so your team is confident updating the site from day one."
+    },
+    {
+     "q": "Can we keep our current design?",
+     "a": "Yes. We can rebuild your current design on a better CMS, or refresh the design at the same time."
+    },
+    {
+     "q": "What happens after launch?",
+     "a": "Our care plan covers updates, backups and fixes, so the CMS stays secure and up to date."
     }
    ]
   },
@@ -478,6 +526,22 @@
     {
      "q": "Can you write the copy as well?",
      "a": "Yes. We offer tone-of-voice and copywriting support, so the words and design work together."
+    },
+    {
+     "q": "Will the new site be accessible?",
+     "a": "We design for readability and accessibility, with clear contrast, readable text, keyboard-friendly navigation and descriptive image text."
+    },
+    {
+     "q": "Can you work with our existing website platform?",
+     "a": "Often, yes. We can redesign on your current platform or recommend moving to a better one if it is holding you back."
+    },
+    {
+     "q": "How will we know the redesign worked?",
+     "a": "We set up tracking before launch, so you can compare enquiries, sign-ups and calls with the old site."
+    },
+    {
+     "q": "How do we get started?",
+     "a": "Book the free 30-minute call to review your current site. We then suggest the pages and changes with the biggest impact."
     }
    ]
   },
@@ -569,6 +633,22 @@
     {
      "q": "Will it work on phones?",
      "a": "Yes. We design portals mobile-first and test them on real devices and browsers."
+    },
+    {
+     "q": "How do we get started?",
+     "a": "Book the free 30-minute call to map your portal: who will use it, what they need to see and do, and which systems it connects to."
+    },
+    {
+     "q": "Can users reset their own passwords and manage their profiles?",
+     "a": "Yes. Self-service account management is standard, so your team isn't handling routine login requests."
+    },
+    {
+     "q": "Can we add features after launch?",
+     "a": "Yes. Portals are built in sprints, so new features can be added in later releases as your needs grow."
+    },
+    {
+     "q": "Will our information stay confidential?",
+     "a": "Yes. We sign NDAs before discussing your systems and data, and access is limited to the people working on the project."
     }
    ]
   }
