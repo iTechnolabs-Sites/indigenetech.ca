@@ -26,6 +26,9 @@ box-shadow: 1px 1px 18px 6px #cecece2e !important;
     box-shadow: unset !important;
  
 }
+.articlesListing .postcontent.pt-15{
+    padding: 15px;
+}
 .toc-sidebar {
     width: 25%;
 }
